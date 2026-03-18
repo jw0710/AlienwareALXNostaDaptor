@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="cablebuild/Desktop_Setup.jpeg" alt="Alienware ALX ATX Conversion Banner" width="100%">
-</p>
 
 # Alienware ALX — ATX PSU Adapter Harness 🔌
 > **Ditch the proprietary PSU. Keep the exhaust flap. Keep the LEDs. Run ATX 3.X and 12VHPWR.**
@@ -12,6 +9,11 @@
 [![Tested](https://img.shields.io/badge/Tested-Alienware%20ALX-green)](#compatibility)
 [![License](https://img.shields.io/badge/License-Custom%20%E2%80%93%20No%20Derivatives-lightgrey)](#license)
 [![Risk](https://img.shields.io/badge/Use%20at%20your%20own%20risk-%E2%9A%A0%EF%B8%8F-red)](#disclaimer)
+
+<p align="center">
+  <img src="cablebuild/Desktop_Setup.jpeg" alt="Alienware ALX ATX Conversion Banner" width="100%">
+</p>
+
 
 ---
 
