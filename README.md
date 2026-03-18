@@ -1,5 +1,5 @@
 
-# Alienware ALX — ATX PSU Adapter Harness 🔌
+# Alienware Area 51 ALX - ATX PSU Adapter Harness 
 > **Ditch the proprietary PSU. Keep the exhaust flap. Keep the LEDs. Run ATX 3.X and 12VHPWR.**
 *Built out of frustration with proprietary hardware; shared so you don't have to figure it out from scratch.*
 
